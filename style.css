@@ -1,1 +1,68 @@
-h1 {color: blue;}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #f5f1e8;
+}
+
+img {
+  display: block;
+  width: 200px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+header, footer {
+  background-color: #a47148;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* Navigation (à mettre en flex) */
+nav ul {
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+
+nav a:hover {
+  background-color: #d8a97c;
+  border-radius: 5px;
+}
+
+main {
+  padding: 40px;
+}
+
+/* Présentation (à mettre en grid) */
+.presentation {
+  margin: 30px 0;
+}
+
+/* Produits (à mettre en grid) */
+.liste-produits {
+  margin-top: 20px;
+}
+
+/* Contact (à mettre en flex) */
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Footer (à mettre en flex) */
+footer p {
+  margin: 0;
+}
