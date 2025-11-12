@@ -61,6 +61,21 @@ main {
 /* Présentation (à mettre en grid) */
 .presentation {
   margin: 30px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  column-gap: 40px;
+  line-height: 30px;
+}
+
+.btn{
+    background-color:#a47148;
+    color: #f5f1e8;
+    border-radius: 5px;
+    padding: 10px;
+}
+.btn:hover{
+  background-color: #d8a97c;
 }
 
 /* Produits (à mettre en grid) */
