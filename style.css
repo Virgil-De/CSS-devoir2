@@ -28,9 +28,19 @@ header, footer {
   padding: 15px 0;
 }
 
+header{
+    display: flex;
+}
+header, .logo, nav{
+    justify-content: space-between;
+    align-content: center;
+}
+
 /* Navigation (à mettre en flex) */
 nav ul {
   list-style: none;
+  display: flex;
+  gap: 20px;
 }
 
 nav a {
