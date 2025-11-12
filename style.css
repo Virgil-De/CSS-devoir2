@@ -148,5 +148,15 @@ button:hover{
 }
 /* Footer (à mettre en flex) */
 footer p {
-  margin: 0;
+    margin: 0;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    background-color: #492c14;
+    color: #f5f1e8;
+    font-size: 0.9em;
+    margin: 10px;
+    max-height: 50px;
 }
