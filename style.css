@@ -67,6 +67,14 @@ main {
   column-gap: 40px;
   line-height: 30px;
 }
+.texte{
+    grid-column-start: 1;
+    grid-column-end:2;
+}
+.image{
+    grid-column-start: 2;
+    grid-column-end:3;
+}
 
 .btn{
     background-color:#a47148;
@@ -81,6 +89,8 @@ main {
 /* Produits (à mettre en grid) */
 .liste-produits {
   margin-top: 20px;
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
 }
 
 /* Contact (à mettre en flex) */
