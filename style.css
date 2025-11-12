@@ -114,8 +114,38 @@ form {
   background-color: white;
   padding: 20px;
   border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
+input, textarea{
+    background-color: #fff7ea;
+    border:solid 1px gray;
+    border-radius: 5px;
+}
+
+button{
+    background-color:#a47148;
+    color: #fff7ea;
+    border-radius: 5px;
+    padding: 5px;
+    border:none;
+    border: solid 1px gray;
+}
+button:hover{
+    color:#a47148;
+    background-color: #fff7ea;
+    border: solid 1px #a47148;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px
+}
 /* Footer (à mettre en flex) */
 footer p {
   margin: 0;
